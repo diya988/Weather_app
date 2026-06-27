@@ -1,0 +1,1 @@
+const openAPIkey='a97857d2d611df665967ebf571e9723b';
